@@ -1,0 +1,200 @@
+{"text": "show me the huge cup", "entities": [[12, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "look for the large chair", "entities": [[13, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "lead me to the tiny book", "entities": [[15, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "can you find the glass box", "entities": [[17, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "where is the black table", "entities": [[13, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "locate the tiny bag", "entities": [[11, 15, "ATTRIBUTE"], [16, 19, "OBJECT"]]}
+{"text": "lead me to the glass cup", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "where is the glass cup", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "point me to the yellow bottle", "entities": [[16, 22, "ATTRIBUTE"], [23, 29, "OBJECT"]]}
+{"text": "show me the triangular bag", "entities": [[12, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "look for the green box", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "look for the tall bag", "entities": [[13, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "find me the triangular table", "entities": [[12, 22, "ATTRIBUTE"], [23, 28, "OBJECT"]]}
+{"text": "can you find the square chair", "entities": [[17, 23, "ATTRIBUTE"], [24, 29, "OBJECT"]]}
+{"text": "lead me to the metal bottle", "entities": [[15, 20, "ATTRIBUTE"], [21, 27, "OBJECT"]]}
+{"text": "search for the plastic cup", "entities": [[15, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "look for the metal bottle", "entities": [[13, 18, "ATTRIBUTE"], [19, 25, "OBJECT"]]}
+{"text": "lead me to the round phone", "entities": [[15, 20, "ATTRIBUTE"], [21, 26, "OBJECT"]]}
+{"text": "can you find the black phone", "entities": [[17, 22, "ATTRIBUTE"], [23, 28, "OBJECT"]]}
+{"text": "lead me to the wooden box", "entities": [[15, 21, "ATTRIBUTE"], [22, 25, "OBJECT"]]}
+{"text": "show me the green chair", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "search for the cylindrical laptop", "entities": [[15, 26, "ATTRIBUTE"], [27, 33, "OBJECT"]]}
+{"text": "find me the green box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "show me the plastic phone", "entities": [[12, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "point me to the round laptop", "entities": [[16, 21, "ATTRIBUTE"], [22, 28, "OBJECT"]]}
+{"text": "find me the small phone", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "search for the metal bag", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "lead me to the square bag", "entities": [[15, 21, "ATTRIBUTE"], [22, 25, "OBJECT"]]}
+{"text": "lead me to the tiny chair", "entities": [[15, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "bring me the orange cup", "entities": [[13, 19, "ATTRIBUTE"], [20, 23, "OBJECT"]]}
+{"text": "locate the wooden chair", "entities": [[11, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "bring me the wooden book", "entities": [[13, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "look for the wooden laptop", "entities": [[13, 19, "ATTRIBUTE"], [20, 26, "OBJECT"]]}
+{"text": "look for the small bottle", "entities": [[13, 18, "ATTRIBUTE"], [19, 25, "OBJECT"]]}
+{"text": "show me the triangular cup", "entities": [[12, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "find me the black box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "can you find the tiny ball", "entities": [[17, 21, "ATTRIBUTE"], [22, 26, "OBJECT"]]}
+{"text": "point me to the triangular bottle", "entities": [[16, 26, "ATTRIBUTE"], [27, 33, "OBJECT"]]}
+{"text": "bring me the cylindrical laptop", "entities": [[13, 24, "ATTRIBUTE"], [25, 31, "OBJECT"]]}
+{"text": "search for the blue table", "entities": [[15, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "where is the plastic chair", "entities": [[13, 20, "ATTRIBUTE"], [21, 26, "OBJECT"]]}
+{"text": "search for the small ball", "entities": [[15, 20, "ATTRIBUTE"], [21, 25, "OBJECT"]]}
+{"text": "can you find the triangular chair", "entities": [[17, 27, "ATTRIBUTE"], [28, 33, "OBJECT"]]}
+{"text": "lead me to the plastic ball", "entities": [[15, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "bring me the short bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "search for the metal bag", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "lead me to the yellow ball", "entities": [[15, 21, "ATTRIBUTE"], [22, 26, "OBJECT"]]}
+{"text": "can you find the wooden book", "entities": [[17, 23, "ATTRIBUTE"], [24, 28, "OBJECT"]]}
+{"text": "show me the tall book", "entities": [[12, 16, "ATTRIBUTE"], [17, 21, "OBJECT"]]}
+{"text": "bring me the blue cup", "entities": [[13, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "where is the pink book", "entities": [[13, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "point me to the square book", "entities": [[16, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "show me the wooden bag", "entities": [[12, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "bring me the tiny cup", "entities": [[13, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "show me the round chair", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "search for the large laptop", "entities": [[15, 20, "ATTRIBUTE"], [21, 27, "OBJECT"]]}
+{"text": "locate the green bag", "entities": [[11, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "can you find the tall bag", "entities": [[17, 21, "ATTRIBUTE"], [22, 25, "OBJECT"]]}
+{"text": "lead me to the cylindrical chair", "entities": [[15, 26, "ATTRIBUTE"], [27, 32, "OBJECT"]]}
+{"text": "can you find the triangular bottle", "entities": [[17, 27, "ATTRIBUTE"], [28, 34, "OBJECT"]]}
+{"text": "look for the short book", "entities": [[13, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "search for the triangular table", "entities": [[15, 25, "ATTRIBUTE"], [26, 31, "OBJECT"]]}
+{"text": "find me the green book", "entities": [[12, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "can you find the large bottle", "entities": [[17, 22, "ATTRIBUTE"], [23, 29, "OBJECT"]]}
+{"text": "can you find the glass bag", "entities": [[17, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "where is the white bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "find me the plastic phone", "entities": [[12, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "look for the yellow table", "entities": [[13, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "where is the wooden table", "entities": [[13, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "bring me the cylindrical phone", "entities": [[13, 24, "ATTRIBUTE"], [25, 30, "OBJECT"]]}
+{"text": "where is the plastic cup", "entities": [[13, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "show me the green bottle", "entities": [[12, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "show me the pink cup", "entities": [[12, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "find me the white ball", "entities": [[12, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "can you find the plastic phone", "entities": [[17, 24, "ATTRIBUTE"], [25, 30, "OBJECT"]]}
+{"text": "bring me the small ball", "entities": [[13, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "search for the yellow laptop", "entities": [[15, 21, "ATTRIBUTE"], [22, 28, "OBJECT"]]}
+{"text": "find me the white bag", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "lead me to the square cup", "entities": [[15, 21, "ATTRIBUTE"], [22, 25, "OBJECT"]]}
+{"text": "search for the red book", "entities": [[15, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "find me the black box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "point me to the cylindrical book", "entities": [[16, 27, "ATTRIBUTE"], [28, 32, "OBJECT"]]}
+{"text": "look for the red table", "entities": [[13, 16, "ATTRIBUTE"], [17, 22, "OBJECT"]]}
+{"text": "bring me the square ball", "entities": [[13, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "locate the yellow box", "entities": [[11, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "lead me to the orange chair", "entities": [[15, 21, "ATTRIBUTE"], [22, 27, "OBJECT"]]}
+{"text": "where is the white bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "lead me to the huge cup", "entities": [[15, 19, "ATTRIBUTE"], [20, 23, "OBJECT"]]}
+{"text": "point me to the tiny bag", "entities": [[16, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "can you find the small bag", "entities": [[17, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "where is the short bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "look for the short bottle", "entities": [[13, 18, "ATTRIBUTE"], [19, 25, "OBJECT"]]}
+{"text": "find me the large box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "locate the small chair", "entities": [[11, 16, "ATTRIBUTE"], [17, 22, "OBJECT"]]}
+{"text": "look for the green table", "entities": [[13, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "where is the large bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "can you find the black bag", "entities": [[17, 22, "ATTRIBUTE"], [23, 26, "OBJECT"]]}
+{"text": "find me the plastic chair", "entities": [[12, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "lead me to the tiny bottle", "entities": [[15, 19, "ATTRIBUTE"], [20, 26, "OBJECT"]]}
+{"text": "look for the wooden ball", "entities": [[13, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "where is the triangular laptop", "entities": [[13, 23, "ATTRIBUTE"], [24, 30, "OBJECT"]]}
+{"text": "point me to the wooden bottle", "entities": [[16, 22, "ATTRIBUTE"], [23, 29, "OBJECT"]]}
+{"text": "show me the cylindrical bag", "entities": [[12, 23, "ATTRIBUTE"], [24, 27, "OBJECT"]]}
+{"text": "show me the tiny chair", "entities": [[12, 16, "ATTRIBUTE"], [17, 22, "OBJECT"]]}
+{"text": "search for the cylindrical chair", "entities": [[15, 26, "ATTRIBUTE"], [27, 32, "OBJECT"]]}
+{"text": "lead me to the tall laptop", "entities": [[15, 19, "ATTRIBUTE"], [20, 26, "OBJECT"]]}
+{"text": "bring me the red table", "entities": [[13, 16, "ATTRIBUTE"], [17, 22, "OBJECT"]]}
+{"text": "show me the tall cup", "entities": [[12, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "lead me to the glass box", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "bring me the huge laptop", "entities": [[13, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "where is the pink book", "entities": [[13, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "lead me to the black bottle", "entities": [[15, 20, "ATTRIBUTE"], [21, 27, "OBJECT"]]}
+{"text": "bring me the pink bottle", "entities": [[13, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "can you find the wooden chair", "entities": [[17, 23, "ATTRIBUTE"], [24, 29, "OBJECT"]]}
+{"text": "look for the blue laptop", "entities": [[13, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "find me the orange book", "entities": [[12, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "locate the cylindrical ball", "entities": [[11, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "where is the tall ball", "entities": [[13, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "find me the short table", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "lead me to the glass box", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "search for the plastic bottle", "entities": [[15, 22, "ATTRIBUTE"], [23, 29, "OBJECT"]]}
+{"text": "lead me to the round ball", "entities": [[15, 20, "ATTRIBUTE"], [21, 25, "OBJECT"]]}
+{"text": "find me the round table", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "search for the metal cup", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "look for the round cup", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "bring me the cylindrical box", "entities": [[13, 24, "ATTRIBUTE"], [25, 28, "OBJECT"]]}
+{"text": "where is the tall book", "entities": [[13, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "find me the huge chair", "entities": [[12, 16, "ATTRIBUTE"], [17, 22, "OBJECT"]]}
+{"text": "find me the round phone", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "look for the black bottle", "entities": [[13, 18, "ATTRIBUTE"], [19, 25, "OBJECT"]]}
+{"text": "find me the blue book", "entities": [[12, 16, "ATTRIBUTE"], [17, 21, "OBJECT"]]}
+{"text": "look for the wooden bag", "entities": [[13, 19, "ATTRIBUTE"], [20, 23, "OBJECT"]]}
+{"text": "look for the blue ball", "entities": [[13, 17, "ATTRIBUTE"], [18, 22, "OBJECT"]]}
+{"text": "look for the round bag", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "can you find the round bottle", "entities": [[17, 22, "ATTRIBUTE"], [23, 29, "OBJECT"]]}
+{"text": "point me to the plastic ball", "entities": [[16, 23, "ATTRIBUTE"], [24, 28, "OBJECT"]]}
+{"text": "point me to the cylindrical bottle", "entities": [[16, 27, "ATTRIBUTE"], [28, 34, "OBJECT"]]}
+{"text": "lead me to the square phone", "entities": [[15, 21, "ATTRIBUTE"], [22, 27, "OBJECT"]]}
+{"text": "where is the tall bottle", "entities": [[13, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "where is the triangular box", "entities": [[13, 23, "ATTRIBUTE"], [24, 27, "OBJECT"]]}
+{"text": "where is the wooden table", "entities": [[13, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "can you find the tiny phone", "entities": [[17, 21, "ATTRIBUTE"], [22, 27, "OBJECT"]]}
+{"text": "search for the short box", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "lead me to the cylindrical bottle", "entities": [[15, 26, "ATTRIBUTE"], [27, 33, "OBJECT"]]}
+{"text": "find me the pink book", "entities": [[12, 16, "ATTRIBUTE"], [17, 21, "OBJECT"]]}
+{"text": "search for the black phone", "entities": [[15, 20, "ATTRIBUTE"], [21, 26, "OBJECT"]]}
+{"text": "look for the wooden table", "entities": [[13, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "search for the tall ball", "entities": [[15, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "locate the plastic ball", "entities": [[11, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "bring me the cylindrical cup", "entities": [[13, 24, "ATTRIBUTE"], [25, 28, "OBJECT"]]}
+{"text": "lead me to the plastic ball", "entities": [[15, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "search for the triangular chair", "entities": [[15, 25, "ATTRIBUTE"], [26, 31, "OBJECT"]]}
+{"text": "point me to the square book", "entities": [[16, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "find me the square table", "entities": [[12, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "lead me to the pink chair", "entities": [[15, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "bring me the black box", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "where is the tiny chair", "entities": [[13, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "point me to the wooden book", "entities": [[16, 22, "ATTRIBUTE"], [23, 27, "OBJECT"]]}
+{"text": "point me to the pink table", "entities": [[16, 20, "ATTRIBUTE"], [21, 26, "OBJECT"]]}
+{"text": "show me the glass box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "bring me the large table", "entities": [[13, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "where is the triangular table", "entities": [[13, 23, "ATTRIBUTE"], [24, 29, "OBJECT"]]}
+{"text": "can you find the square box", "entities": [[17, 23, "ATTRIBUTE"], [24, 27, "OBJECT"]]}
+{"text": "search for the large laptop", "entities": [[15, 20, "ATTRIBUTE"], [21, 27, "OBJECT"]]}
+{"text": "look for the short cup", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "locate the red ball", "entities": [[11, 14, "ATTRIBUTE"], [15, 19, "OBJECT"]]}
+{"text": "show me the large phone", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "show me the metal laptop", "entities": [[12, 17, "ATTRIBUTE"], [18, 24, "OBJECT"]]}
+{"text": "find me the pink box", "entities": [[12, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "where is the plastic book", "entities": [[13, 20, "ATTRIBUTE"], [21, 25, "OBJECT"]]}
+{"text": "look for the metal box", "entities": [[13, 18, "ATTRIBUTE"], [19, 22, "OBJECT"]]}
+{"text": "where is the pink box", "entities": [[13, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "where is the square phone", "entities": [[13, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "locate the tiny chair", "entities": [[11, 15, "ATTRIBUTE"], [16, 21, "OBJECT"]]}
+{"text": "point me to the plastic cup", "entities": [[16, 23, "ATTRIBUTE"], [24, 27, "OBJECT"]]}
+{"text": "search for the metal bag", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}
+{"text": "search for the triangular phone", "entities": [[15, 25, "ATTRIBUTE"], [26, 31, "OBJECT"]]}
+{"text": "find me the short bag", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "point me to the yellow phone", "entities": [[16, 22, "ATTRIBUTE"], [23, 28, "OBJECT"]]}
+{"text": "locate the cylindrical phone", "entities": [[11, 22, "ATTRIBUTE"], [23, 28, "OBJECT"]]}
+{"text": "where is the metal ball", "entities": [[13, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "look for the black table", "entities": [[13, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "show me the short table", "entities": [[12, 17, "ATTRIBUTE"], [18, 23, "OBJECT"]]}
+{"text": "where is the round book", "entities": [[13, 18, "ATTRIBUTE"], [19, 23, "OBJECT"]]}
+{"text": "find me the wooden phone", "entities": [[12, 18, "ATTRIBUTE"], [19, 24, "OBJECT"]]}
+{"text": "point me to the round table", "entities": [[16, 21, "ATTRIBUTE"], [22, 27, "OBJECT"]]}
+{"text": "find me the plastic box", "entities": [[12, 19, "ATTRIBUTE"], [20, 23, "OBJECT"]]}
+{"text": "where is the round bottle", "entities": [[13, 18, "ATTRIBUTE"], [19, 25, "OBJECT"]]}
+{"text": "locate the pink bag", "entities": [[11, 15, "ATTRIBUTE"], [16, 19, "OBJECT"]]}
+{"text": "show me the metal box", "entities": [[12, 17, "ATTRIBUTE"], [18, 21, "OBJECT"]]}
+{"text": "find me the cylindrical cup", "entities": [[12, 23, "ATTRIBUTE"], [24, 27, "OBJECT"]]}
+{"text": "lead me to the blue chair", "entities": [[15, 19, "ATTRIBUTE"], [20, 25, "OBJECT"]]}
+{"text": "locate the round box", "entities": [[11, 16, "ATTRIBUTE"], [17, 20, "OBJECT"]]}
+{"text": "search for the square bottle", "entities": [[15, 21, "ATTRIBUTE"], [22, 28, "OBJECT"]]}
+{"text": "look for the triangular laptop", "entities": [[13, 23, "ATTRIBUTE"], [24, 30, "OBJECT"]]}
+{"text": "can you find the pink ball", "entities": [[17, 21, "ATTRIBUTE"], [22, 26, "OBJECT"]]}
+{"text": "search for the pink ball", "entities": [[15, 19, "ATTRIBUTE"], [20, 24, "OBJECT"]]}
+{"text": "find me the plastic bag", "entities": [[12, 19, "ATTRIBUTE"], [20, 23, "OBJECT"]]}
+{"text": "search for the green chair", "entities": [[15, 20, "ATTRIBUTE"], [21, 26, "OBJECT"]]}
+{"text": "lead me to the black cup", "entities": [[15, 20, "ATTRIBUTE"], [21, 24, "OBJECT"]]}

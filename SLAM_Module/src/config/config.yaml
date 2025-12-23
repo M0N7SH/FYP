@@ -1,0 +1,59 @@
+# Smart Spectacles Navigation Configuration
+
+# Camera Settings
+camera:
+  device_id: 0
+  width: 640
+  height: 480
+  fps: 30
+  calibration_file: "camera_calibration.npz"
+
+# SLAM Settings
+slam:
+  orb_features: 1000
+  min_matches: 50
+  keyframe_threshold: 0.7
+  map_save_interval: 30  # seconds
+
+# Object Detection Settings
+detection:
+  model_path: "D:/College/FYP/FYP/yoloe-11s-seg.pt"
+  confidence_threshold: 0.5
+  max_detection_distance: 10.0
+  priority_objects:
+    - person
+    - car
+    - bicycle
+    - chair
+    - bottle
+    - cup
+    - traffic light
+    - stop sign
+
+# Path Planning Settings
+planning:
+  safety_distance: 1.0
+  max_planning_distance: 20.0
+  path_update_interval: 0.5  # seconds
+  obstacle_avoidance_strength: 2.0
+
+# Voice Guidance Settings
+voice:
+  enabled: true
+  rate: 150  # words per minute
+  volume: 0.9
+  guidance_update_interval: 2.0  # seconds
+  message_cooldown: 3.0  # seconds between similar messages
+  
+# System Settings
+system:
+  debug_mode: false
+  save_session_on_exit: true
+  log_level: "INFO"
+  performance_monitoring: true
+
+# Navigation Modes
+navigation:
+  default_mode: "idle"  # idle, searching, navigating
+  auto_target_selection: false
+  target_timeout: 30.0  # seconds

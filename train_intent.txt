@@ -1,0 +1,235 @@
+__label__object_detection where is my pen
+__label__object_detection find the chair
+__label__object_detection locate the book
+__label__object_detection show me the table
+__label__object_detection where is the laptop
+__label__object_detection find my keys
+__label__object_detection locate the bottle
+__label__object_detection show me the phone
+__label__object_detection where is the notebook
+__label__object_detection find the glasses
+__label__object_detection locate the wallet
+__label__object_detection where is the bag
+__label__object_detection find the remote
+__label__object_detection show me the cup
+__label__object_detection locate the watch
+__label__object_detection where is my charger
+__label__object_detection find the book on table
+__label__object_detection locate the pen on desk
+__label__object_detection show me my shoes
+__label__object_detection where is my jacket
+__label__object_detection locate the bottle on shelf
+__label__object_detection find the keys on table
+__label__object_detection where is my phone
+__label__object_detection show me my wallet
+__label__object_detection find the notebook
+__label__object_detection locate the bag on chair
+__label__object_detection where is the laptop on desk
+__label__object_detection show me my sunglasses
+__label__object_detection find the remote control
+__label__object_detection locate the mouse on desk
+__label__object_detection where is the pen on floor
+__label__object_detection show me the water bottle
+__label__object_detection find the book under table
+__label__object_detection locate my headphones
+__label__object_detection where is the TV remote
+__label__object_detection show me the coffee mug
+__label__object_detection find the umbrella
+__label__object_detection locate the keys in drawer
+__label__object_detection where is the notebook in bag
+__label__object_detection show me the wallet on table
+__label__object_detection find the pencil
+__label__object_detection locate the backpack
+__label__object_detection where is the reading glasses
+__label__object_detection show me the phone charger
+__label__object_detection find the folder
+__label__object_detection locate the camera
+__label__object_detection where is my tablet
+__label__object_detection show me the earrings
+__label__object_detection find the ring
+__label__object_detection locate the wallet in bag
+__label__object_detection where is the umbrella stand
+__label__object_detection show me the notebook on shelf
+__label__object_detection find the shoes
+__label__object_detection locate the watch in drawer
+__label__object_detection where is my scarf
+__label__object_detection show me the backpack
+__label__object_detection find the pen on desk
+__label__object_detection locate the coffee cup
+__label__object_detection where is the bottle of water
+__label__object_detection show me the jacket
+__label__object_detection find the newspaper
+__label__object_detection locate the keys on shelf
+__label__object_detection where is the book under chair
+__label__object_detection show me the spectacles
+__label__object_detection find the bag on floor
+__label__object_detection locate the tablet in drawer
+__label__object_detection where is my hat
+__label__object_detection show me the shoes in closet
+__label__object_detection find the folder on desk
+__label__object_detection locate the pen in bag
+__label__object_detection where is the pencil case
+__label__object_detection show me the remote on couch
+__label__object_detection find the phone on table
+__label__object_detection locate the book in bag
+__label__object_detection where is my wallet in drawer
+__label__object_detection show me the headphones
+__label__object_detection find the jacket on chair
+__label__object_detection locate the bottle on desk
+__label__object_detection where is the shoes under bed
+__label__object_detection show me the cup on table
+__label__object_detection find the spectacles on desk
+__label__object_detection locate the pen under bed
+__label__object_detection where is the notebook on shelf
+__label__object_detection show me the bag under table
+__label__object_detection find the ring in box
+__label__object_detection locate the earrings in drawer
+__label__object_detection where is the watch on table
+__label__object_detection show me the pencil on shelf
+__label__object_detection find the folder in bag
+__label__object_detection locate the book on desk
+__label__object_detection where is the keys on floor
+__label__object_detection show me the bottle in fridge
+__label__object_detection find the shoes on floor
+__label__object_detection locate the wallet on chair
+__label__object_detection where is my charger on table
+__label__object_detection show me the headphones in bag
+__label__object_detection find the pen on bookshelf
+__label__object_detection locate the notebook on floor
+__label__object_detection where is the jacket on hanger
+__label__object_detection show me the bag in room
+__label__object_detection find the tablet on desk
+__label__object_detection locate the spectacles in bag
+__label__object_detection where is my phone on bed
+__label__object_detection show me the folder on shelf
+__label__object_detection find the coffee cup on desk
+__label__object_detection locate the ring on table
+__label__object_detection where is the earrings in box
+__label__object_detection show me the keys in bag
+__label__object_detection find the backpack under chair
+__label__object_detection locate the water bottle on table
+__label__object_detection where is the notebook in drawer
+__label__object_detection show me the shoes on shelf
+__label__object_detection find the pen in pencil case
+__label__object_detection locate the tablet in bag
+__label__object_detection where is the jacket on bed
+__label__object_detection show me the wallet in room
+__label__navigation take me to the kitchen
+__label__navigation guide me to the living room
+__label__navigation navigate to the corridor
+__label__navigation lead me to the study room
+__label__navigation go to the bedroom
+__label__navigation take me upstairs
+__label__navigation show me the way to the garden
+__label__navigation lead me to the bathroom
+__label__navigation guide me to the front door
+__label__navigation navigate to the balcony
+__label__navigation take me to the dining room
+__label__navigation guide me to the hallway
+__label__navigation lead me to the terrace
+__label__navigation show me the path to the garage
+__label__navigation take me to the porch
+__label__navigation guide me to the library
+__label__navigation navigate to the office
+__label__navigation lead me to the lounge
+__label__navigation show me the way to the elevator
+__label__navigation take me to the basement
+__label__navigation guide me to the stairs
+__label__navigation lead me to the gate
+__label__navigation show me the path to the playground
+__label__navigation take me to the corridor near kitchen
+__label__navigation guide me to the bedroom upstairs
+__label__navigation navigate to the living room corner
+__label__navigation lead me to the bathroom next to office
+__label__navigation show me the way to the pantry
+__label__navigation take me to the study table
+__label__navigation guide me to the meeting room
+__label__navigation navigate to the terrace balcony
+__label__navigation lead me to the lounge area
+__label__navigation show me the path to the backyard
+__label__navigation take me to the rooftop
+__label__navigation guide me to the guest room
+__label__navigation lead me to the front porch
+__label__navigation show me the way to the driveway
+__label__navigation take me to the side yard
+__label__navigation guide me to the living area
+__label__navigation navigate to the office desk
+__label__navigation lead me to the pantry shelf
+__label__navigation show me the path to the garage door
+__label__navigation take me to the elevator lobby
+__label__navigation guide me to the corridor near stairs
+__label__navigation lead me to the main gate
+__label__navigation show me the way to the terrace door
+__label__navigation take me to the staircase
+__label__navigation guide me to the kitchen counter
+__label__navigation navigate to the study corner
+__label__navigation lead me to the balcony door
+__label__navigation show me the path to the front desk
+__label__navigation take me to the wardrobe
+__label__navigation guide me to the closet
+__label__navigation lead me to the hall corner
+__label__navigation show me the way to the storage room
+__label__navigation take me to the garden gate
+__label__navigation guide me to the lobby
+__label__navigation navigate to the kitchen pantry
+__label__navigation lead me to the living room sofa
+__label__navigation show me the path to the reading area
+__label__navigation take me to the computer desk
+__label__navigation guide me to the guest hall
+__label__navigation navigate to the library shelf
+__label__navigation lead me to the bathroom sink
+__label__navigation show me the way to the balcony railing
+__label__navigation take me to the lounge chair
+__label__navigation guide me to the bedroom closet
+__label__navigation navigate to the dining table
+__label__navigation lead me to the staircase landing
+__label__navigation show me the path to the rooftop terrace
+__label__navigation take me to the laundry area
+__label__navigation guide me to the pantry cabinet
+__label__navigation navigate to the side corridor
+__label__navigation lead me to the kitchen island
+__label__navigation show me the way to the office chair
+__label__navigation take me to the guest bedroom
+__label__navigation guide me to the study room desk
+__label__navigation navigate to the lounge sofa
+__label__navigation lead me to the terrace table
+__label__navigation show me the path to the garage side door
+__label__navigation take me to the main entrance
+__label__navigation guide me to the front yard
+__label__navigation navigate to the backyard garden
+__label__navigation lead me to the rooftop ladder
+__label__navigation show me the way to the parking area
+__label__navigation take me to the play area
+__label__navigation guide me to the hallway corner
+__label__navigation navigate to the corridor near garden
+__label__navigation lead me to the side porch
+__label__navigation show me the path to the staircase near lobby
+__label__navigation take me to the guest corridor
+__label__navigation guide me to the reading room
+__label__navigation navigate to the office corner
+__label__navigation lead me to the side yard gate
+__label__navigation show me the way to the main corridor
+__label__navigation take me to the lounge balcony
+__label__navigation guide me to the dining area
+__label__navigation navigate to the kitchen door
+__label__navigation lead me to the living room table
+__label__navigation show me the path to the front entrance
+__label__navigation take me to the basement stairs
+__label__navigation guide me to the storage shelf
+__label__navigation navigate to the corridor near lounge
+__label__navigation lead me to the backyard gate
+__label__navigation show me the way to the elevator shaft
+__label__navigation take me to the staircase railing
+__label__navigation guide me to the rooftop corner
+__label__navigation navigate to the guest hall corner
+__label__navigation lead me to the library desk
+__label__navigation show me the path to the front lobby
+__label__navigation take me to the terrace garden
+__label__navigation guide me to the hallway near kitchen
+__label__navigation navigate to the dining room table
+__label__navigation lead me to the kitchen sink
+__label__navigation show me the way to the study table
+__label__navigation take me to the lounge area sofa
+__label__navigation guide me to the balcony area
+__label__navigation navigate to the laundry corner
+__label__navigation lead me to the garage parking

@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+smart_spectacles_env/
+SLAM_Module/smart_spectacles_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+smart_spectacles.log
+
+# Model files (too large for git)
+*.pt
+*.pth
+*.onnx
+*.bin
+models/
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# HuggingFace cache (on D: drive)
+huggingface_cache/
+
+# Large audio/video files
+*.wav
+*.mp3
+*.mp4
+*.avi
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
