@@ -25,7 +25,11 @@ smart_spectacles.log
 *.pth
 *.onnx
 *.bin
+*.ftz
+*.ts
 models/
+mobileclip_blt.ts
+intent_classifier.ftz
 
 # Cache
 .cache/

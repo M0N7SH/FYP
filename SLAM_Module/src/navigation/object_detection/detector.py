@@ -18,7 +18,7 @@ class Detection:
 class ObjectDetector:
     """Object detection using YOLO for smart spectacles navigation"""
     
-    def __init__(self, model_path: str = r'D:\College\FYP\FYP\yoloe-11s-seg.pt', confidence_threshold: float = 0.5):
+    def __init__(self, model_path: str = r'D:\College\FYP\FYP\yoloe-11s-seg.pt', confidence_threshold: float = 0.3):
         """
         Initialize object detector
         
@@ -38,7 +38,7 @@ class ObjectDetector:
         
         # Performance optimization
         self.frame_count = 0
-        self.detection_interval = 2  # Run detection every 2 frames
+        self.detection_interval = 1  # Run detection every 1 frame (increased frequency)
         self.last_detections = []
         
         # Distance calibration

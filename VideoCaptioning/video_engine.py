@@ -52,9 +52,9 @@ class VideoEngine:
                         caption = self.model.answer_question(image_embeds, prompt, self.tokenizer)
                     
                     # Mark as urgent
-                    self.caption_queue.put(f"To your question '{prompt}', the answer is: {caption}")
+                    self.caption_queue.put(f"{caption}")
                 
-            time.sleep(0.1) # Check more frequently for queries
+            time.sleep(0.01) # Reduced sleep for near-instant query polling
 
     def start_processing(self):
         self.is_running = True

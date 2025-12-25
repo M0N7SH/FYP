@@ -3,8 +3,10 @@
 # Camera Settings
 camera:
   device_id: 0
-  width: 640
-  height: 480
+  use_network_stream: false
+  stream_url: "tcp://192.168.1.100:8888" # Update with your Pi's IP
+  width: 1280
+  height: 720
   fps: 30
   calibration_file: "camera_calibration.npz"
 
@@ -18,7 +20,7 @@ slam:
 # Object Detection Settings
 detection:
   model_path: "D:/College/FYP/FYP/yoloe-11s-seg.pt"
-  confidence_threshold: 0.5
+  confidence_threshold: 0.3
   max_detection_distance: 10.0
   priority_objects:
     - person

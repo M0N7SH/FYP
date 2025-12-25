@@ -402,8 +402,8 @@ class VisualSLAM:
     def save_map(self, filename: str):
         """Save map to file"""
         map_data = {
-            'poses': [(pose.position, pose.rotation, pose.timestamp) for pose in self.poses],
-            'map_points': [point.position for point in self.map_points],
+            'poses': np.array([(pose.position, pose.rotation, pose.timestamp) for pose in self.poses], dtype=object),
+            'map_points': np.array([point.position for point in self.map_points], dtype=object),
             'camera_matrix': self.camera_matrix,
             'dist_coeffs': self.dist_coeffs
         }

@@ -36,8 +36,10 @@ class NavigationSystem:
         self.camera_matrix = camera_matrix
         self.dist_coeffs = dist_coeffs
         
-        # Load configuration
-        self.config = config or self._default_config()
+        # Load configuration - merge with defaults to ensure all keys exist
+        self.config = self._default_config()
+        if config:
+            self.config.update(config)
         
         # Initialize subsystems
         self.slam = VisualSLAM(camera_matrix, dist_coeffs)
@@ -66,6 +68,9 @@ class NavigationSystem:
         # Navigation mode
         self.navigation_mode = 'idle'  # 'idle', 'searching', 'navigating'
         self.target_object = None
+        self.target_search_start_time = None  # Track when search started
+        self.search_timeout = 15.0  # Timeout in seconds before giving up
+        self.target_not_found_announced = False  # Prevent repeated announcements
         
         # Performance monitoring
         self.frame_count = 0
@@ -185,6 +190,18 @@ class NavigationSystem:
                 
                 # Announce target found with detailed direction
                 self._announce_target_found(target_detection, direction_info)
+            else:
+                # Target not found yet - check for timeout
+                if self.target_search_start_time:
+                    elapsed = time.time() - self.target_search_start_time
+                    if elapsed > self.search_timeout and not self.target_not_found_announced:
+                        # Timeout reached - announce target not found
+                        self.logger.warning(f"Search timeout: {self.target_object} not found after {self.search_timeout}s")
+                        self.voice_guidance.announce_status(
+                            f"I couldn't find {self.target_object}. Try looking around or give a new command."
+                        )
+                        self.target_not_found_announced = True
+                        # Stay in searching mode but user can issue new command
         
         # Provide navigation guidance if actively navigating
         elif self.navigation_mode == 'navigating' and self.target_object:
@@ -437,6 +454,8 @@ class NavigationSystem:
         """
         self.target_object = object_name
         self.navigation_mode = 'searching'
+        self.target_search_start_time = time.time()  # Start search timer
+        self.target_not_found_announced = False  # Reset announcement flag
         self.planner.clear_goal()
         
         # Update YOLOE zero-shot classes with the new target
@@ -450,6 +469,9 @@ class NavigationSystem:
         self.target_object = None
         self.navigation_mode = 'idle'
         self.planner.clear_goal()
+        
+        # Optimization: Clear the voice queue immediately so it stops talking
+        self.voice_guidance.clear_queue()
         
         self.logger.info("Navigation target cleared")
         self.voice_guidance.announce_status("Navigation stopped")

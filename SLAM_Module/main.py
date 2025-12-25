@@ -48,6 +48,8 @@ class SmartSpectaclesApp:
         self.paused = False
         self.last_frame = None
         self.initialized_core = False
+        self.initialization_failed = False # New: Track initialization failures
+        self.error_message = "" # New: Store error message
         self.force_camera = False # New: Allow reading frames even if SLAM is paused
         
         self.logger = logging.getLogger(__name__)
@@ -98,11 +100,21 @@ class SmartSpectaclesApp:
         try:
             # Open camera
             camera_config = self.config.get('camera', {})
-            device_id = camera_config.get('device_id', 0)
+            # Determine source (local camera ID or network stream)
+            use_network = camera_config.get('use_network_stream', False)
+            source = camera_config.get('stream_url', 0) if use_network else camera_config.get('device_id', 0)
             
-            self.camera = cv2.VideoCapture(device_id)
+            # Protocol Fix: If it's a network stream ending in .mjpg or starting with tcp/http
+            if isinstance(source, str):
+                # Autocorrect tcp:// to http:// if ffmpeg MJPEG stream is expected
+                if source.startswith('tcp://') and source.endswith('.mjpg'):
+                    self.logger.warning(f"Protocol correction: changing {source} to http:// equivalent")
+                    source = source.replace('tcp://', 'http://')
+            
+            self.logger.info(f"Opening camera source: {source}")
+            self.camera = cv2.VideoCapture(source)
             if not self.camera.isOpened():
-                self.logger.error(f"Cannot open camera {device_id}")
+                self.logger.error(f"Cannot open camera source: {source}")
                 return False
             
             # Set camera properties
@@ -113,6 +125,8 @@ class SmartSpectaclesApp:
             self.camera.set(cv2.CAP_PROP_FRAME_WIDTH, width)
             self.camera.set(cv2.CAP_PROP_FRAME_HEIGHT, height)
             self.camera.set(cv2.CAP_PROP_FPS, fps)
+            # Optimization: Set Buffer Size to 1 to prevent lag in network streams
+            self.camera.set(cv2.CAP_PROP_BUFFERSIZE, 1)
             
             # Load camera calibration
             calibration_file = camera_config.get('calibration_file', 'camera_calibration.npz')
@@ -133,7 +147,9 @@ class SmartSpectaclesApp:
             return True
             
         except Exception as e:
-            self.logger.error(f"Camera initialization failed: {e}")
+            self.error_message = f"Camera initialization failed: {e}"
+            self.logger.error(self.error_message)
+            self.initialization_failed = True
             return False
     
     def initialize_navigation(self) -> bool:
@@ -154,7 +170,9 @@ class SmartSpectaclesApp:
                 'detection_confidence': self.config.get('detection', {}).get('confidence_threshold', 0.5),
                 'safety_distance': self.config.get('planning', {}).get('safety_distance', 1.0),
                 'voice_rate': self.config.get('voice', {}).get('rate', 150),
-                'voice_volume': self.config.get('voice', {}).get('volume', 0.9)
+                'voice_volume': self.config.get('voice', {}).get('volume', 0.9),
+                'guidance_update_interval': 2.0,
+                'search_timeout': 15.0
             }
             
             self.nav_system = NavigationSystem(
@@ -174,9 +192,11 @@ class SmartSpectaclesApp:
         """Run the main application loop with Warm Start initialization"""
         self.logger.info("Initializing core systems (Warm Start)...")
         if not self.initialize_camera():
+            self.initialization_failed = True
             self.logger.error("Camera initialization failed")
             return False
         if not self.initialize_navigation():
+            self.initialization_failed = True
             self.logger.error("Navigation initialization failed")
             return False
         self.initialized_core = True
@@ -211,7 +231,8 @@ class SmartSpectaclesApp:
                         except: pass
                 
                 # Handle keyboard input
-                key = cv2.waitKey(1) & 0xFF
+                # Optimization: 2ms WaitKey for better UI thread stability on Windows
+                key = cv2.waitKey(2) & 0xFF
                 if not self._handle_keyboard_input(key):
                     break
                     
@@ -380,6 +401,10 @@ def main():
                        help='Configuration file path')
     parser.add_argument('--calibrate', action='store_true',
                        help='Run camera calibration mode')
+    parser.add_argument('--stream', action='store_true',
+                       help='Use network stream from Raspberry Pi')
+    parser.add_argument('--url', 
+                       help='URL for network stream (e.g. tcp://192.168.1.100:8888)')
     
     # Calibration arguments
     parser.add_argument('--calibration-images', 
@@ -399,6 +424,14 @@ def main():
     else:
         # Run main application
         app = SmartSpectaclesApp(args.config)
+        
+        # Override config with command line arguments if provided
+        if args.stream:
+            app.config['camera']['use_network_stream'] = True
+        if args.url:
+            app.config['camera']['stream_url'] = args.url
+            app.config['camera']['use_network_stream'] = True
+            
         success = app.run()
         sys.exit(0 if success else 1)
 

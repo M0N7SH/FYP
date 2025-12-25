@@ -4,23 +4,28 @@ import logging
 import threading
 import queue
 import time
-from dataclasses import dataclass
+import os
+import asyncio
+from dataclasses import dataclass, field
 
-# For text-to-speech (you might need to install pyttsx3: pip install pyttsx3)
+# Use edge-tts for consistent TTS (same as AudioStreamer)
 try:
-    import pyttsx3
+    import edge_tts
+    import pygame
     TTS_AVAILABLE = True
 except ImportError:
     TTS_AVAILABLE = False
-    print("Warning: pyttsx3 not available. Voice guidance will be disabled.")
+    print("Warning: edge-tts/pygame not available. Voice guidance will be disabled.")
 
-@dataclass
+# Note: pygame.mixer.init() is now called once in main.py
+
+@dataclass(order=True)
 class GuidanceMessage:
     """Voice guidance message"""
-    text: str
     priority: int  # 1=low, 2=medium, 3=high
     timestamp: float
-    category: str  # 'navigation', 'obstacle', 'target', 'status'
+    text: str = field(compare=False)
+    category: str = field(compare=False)  # 'navigation', 'obstacle', 'target', 'status'
 
 class VoiceGuidance:
     """Voice guidance system for smart spectacles"""
@@ -30,7 +35,7 @@ class VoiceGuidance:
         Initialize voice guidance system
         
         Args:
-            voice_rate: Speech rate (words per minute)
+            voice_rate: Speech rate (words per minute) - not used with edge-tts
             voice_volume: Voice volume (0.0 to 1.0)
         """
         # Setup logging first
@@ -45,10 +50,11 @@ class VoiceGuidance:
         self.message_queue = queue.PriorityQueue()
         self.is_speaking = False
         
-        # TTS engine
-        self.tts_engine = None
+        # TTS engine (edge-tts based)
+        self.tts_available = TTS_AVAILABLE
         if TTS_AVAILABLE:
-            self._init_tts_engine()
+            self.tts_available = True
+            # Note: mixer is initialized in main.py
         
         # Voice guidance thread
         self.guidance_thread = None
@@ -60,31 +66,8 @@ class VoiceGuidance:
         self.message_cooldown = 3.0  # Seconds between similar messages
         
     def _init_tts_engine(self):
-        """Initialize text-to-speech engine"""
-        try:
-            self.tts_engine = pyttsx3.init()
-            
-            # Set voice properties
-            self.tts_engine.setProperty('rate', self.voice_rate)
-            self.tts_engine.setProperty('volume', self.voice_volume)
-            
-            # Try to set a clear voice
-            voices = self.tts_engine.getProperty('voices')
-            if voices:
-                # Prefer female voice if available (often clearer)
-                for voice in voices:
-                    if 'female' in voice.name.lower() or 'zira' in voice.name.lower():
-                        self.tts_engine.setProperty('voice', voice.id)
-                        break
-                else:
-                    # Use first available voice
-                    self.tts_engine.setProperty('voice', voices[0].id)
-            
-            self.logger.info("TTS engine initialized successfully")
-            
-        except Exception as e:
-            self.logger.error(f"Failed to initialize TTS engine: {e}")
-            self.tts_engine = None
+        """Initialize text-to-speech engine - now using edge-tts"""
+        pass  # Initialization done in __init__
     
     def _start_guidance_thread(self):
         """Start the voice guidance thread"""
@@ -107,8 +90,8 @@ class VoiceGuidance:
                 self.logger.error(f"Error in guidance worker: {e}")
     
     def _speak_message(self, message: GuidanceMessage):
-        """Speak a guidance message"""
-        if not self.tts_engine or not self.enabled:
+        """Speak a guidance message using edge-tts"""
+        if not self.tts_available or not self.enabled:
             # Fallback: print message
             print(f"[VOICE] {message.text}")
             return
@@ -117,8 +100,29 @@ class VoiceGuidance:
             self.is_speaking = True
             self.logger.info(f"Speaking: {message.text}")
             
-            self.tts_engine.say(message.text)
-            self.tts_engine.runAndWait()
+            # Run edge-tts synchronously
+            async def _speak():
+                timestamp = int(time.time() * 1000)
+                filename = f"nav_speech_{timestamp}.mp3"
+                try:
+                    communicate = edge_tts.Communicate(message.text, "en-US-AvaNeural")
+                    await communicate.save(filename)
+                    
+                    pygame.mixer.music.load(filename)
+                    pygame.mixer.music.play()
+                    while pygame.mixer.music.get_busy():
+                        await asyncio.sleep(0.1)
+                    pygame.mixer.music.unload()
+                finally:
+                    try: os.remove(filename)
+                    except: pass
+            
+            loop = asyncio.new_event_loop()
+            asyncio.set_event_loop(loop)
+            try:
+                loop.run_until_complete(_speak())
+            finally:
+                loop.close()
             
         except Exception as e:
             self.logger.error(f"TTS error: {e}")
@@ -342,14 +346,17 @@ class VoiceGuidance:
             rate: Speech rate (words per minute)
             volume: Voice volume (0.0 to 1.0)
         """
-        if self.tts_engine:
+        if self.tts_available:
             if rate is not None:
                 self.voice_rate = rate
-                self.tts_engine.setProperty('rate', rate)
+                # Note: edge-tts rate control is done per-call, not globally here
                 
             if volume is not None:
                 self.voice_volume = volume
-                self.tts_engine.setProperty('volume', volume)
+                try:
+                    pygame.mixer.music.set_volume(volume)
+                except:
+                    pass
     
     def enable_voice(self):
         """Enable voice guidance"""
@@ -412,9 +419,9 @@ class VoiceGuidance:
         if self.guidance_thread:
             self.guidance_thread.join(timeout=2.0)
         
-        if self.tts_engine:
+        if self.tts_available:
             try:
-                self.tts_engine.stop()
+                pygame.mixer.quit()
             except:
                 pass
         

@@ -187,8 +187,8 @@ class PathPlanner:
             return None
             
         path_points = []
-        current_pos = self.current_position.copy()
-        goal_pos = self.current_goal.target_position
+        current_pos = self.current_position.flatten()
+        goal_pos = self.current_goal.target_position.flatten()
         
         max_iterations = 100
         step_size = 0.1
@@ -207,7 +207,7 @@ class PathPlanner:
             repulsive_force = np.zeros(3)
             
             for obstacle in self.obstacles:
-                obs_vector = current_pos - obstacle.position
+                obs_vector = (current_pos - obstacle.position).flatten()
                 obs_distance = np.linalg.norm(obs_vector)
                 
                 # Only consider nearby obstacles
@@ -287,10 +287,10 @@ class PathPlanner:
         Returns:
             Distance to line segment
         """
-        # Ensure all inputs are numpy arrays
-        point = np.asarray(point, dtype=np.float64)
-        line_start = np.asarray(line_start, dtype=np.float64)
-        line_end = np.asarray(line_end, dtype=np.float64)
+        # Ensure all inputs are 1D numpy arrays
+        point = np.asarray(point, dtype=np.float64).flatten()
+        line_start = np.asarray(line_start, dtype=np.float64).flatten()
+        line_end = np.asarray(line_end, dtype=np.float64).flatten()
         
         line_vec = line_end - line_start
         point_vec = point - line_start

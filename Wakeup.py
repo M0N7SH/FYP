@@ -68,7 +68,31 @@ def get_command(wake_word="computer", vosk_model_path=r"D:\College\FYP\FYP\model
             # Detect wake word
             keyword_index = porcupine.process(pcm)
             if keyword_index >= 0:
-                print("Wake word detected! Listening for command...")
+                print("Wake word detected! Responding...")
+                
+                # Play responsive acknowledgment
+                try:
+                    import asyncio
+                    import edge_tts
+                    import pygame
+                    
+                    async def speak_ack():
+                        communicate = edge_tts.Communicate("Yes, how can I help?", "en-US-AvaNeural")
+                        await communicate.save("ack_temp.mp3")
+                        # Note: mixer is initialized in main.py
+                        pygame.mixer.music.load("ack_temp.mp3")
+                        pygame.mixer.music.play()
+                        while pygame.mixer.music.get_busy():
+                            await asyncio.sleep(0.1)
+                        pygame.mixer.music.unload()
+                        try: os.remove("ack_temp.mp3")
+                        except: pass
+                    
+                    asyncio.run(speak_ack())
+                except Exception as e:
+                    print(f"Ack audio error: {e}")
+                
+                print("Listening for command...")
                 command = listen_command(recognizer)
                 if command:
                     print(f"Recognized command: {command}")

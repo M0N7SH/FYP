@@ -24,7 +24,7 @@ class AudioStreamer:
             if not self.audio_queue.empty():
                 text = self.audio_queue.get()
                 loop.run_until_complete(self._speak_async(text))
-            time.sleep(0.1)
+            time.sleep(0.01) # Faster polling for new audio text
 
     async def _speak_async(self, text):
         try:
@@ -58,6 +58,15 @@ class AudioStreamer:
     def queue_text(self, text):
         # Optional: could clear queue here if we only want the absolute latest
         self.audio_queue.put(text)
+    
+    def speak_now(self, text):
+        """Synchronously speak text immediately (for quick responses like wake word ack)"""
+        import asyncio
+        loop = asyncio.new_event_loop()
+        try:
+            loop.run_until_complete(self._speak_async(text))
+        finally:
+            loop.close()
 
     def stop(self):
         self.is_running = False

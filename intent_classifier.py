@@ -31,7 +31,17 @@ def get_intent(command_text):
     if any(word in command_text for word in shopping_keywords):
         return "shopping"
     
-    # Step 2: Predict intent using FastText for other classes
+    # Step 2: Check for navigation keywords
+    nav_keywords = ["navigate", "lead me", "take me", "guide me", "go to", "path to", "way to", "lead"]
+    if any(word in command_text for word in nav_keywords):
+        return "navigation"
+    
+    # Step 3: Check for exit/stop keywords
+    exit_keywords = ["thank you", "thanks", "stop", "exit", "quit", "done", "shut down", "go idle"]
+    if any(word in command_text for word in exit_keywords):
+        return "exit"
+    
+    # Step 4: Predict intent using FastText for other classes
     intent_label = model.predict(command_text)[0][0]
     intent = intent_label.replace("__label__", "")
     return intent
